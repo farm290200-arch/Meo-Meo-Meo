@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Generator",
+  "description": "A web application that uses AI to generate images from text prompts. Users can input a description, choose an aspect ratio, and the app will create a visual representation.",
+  "requestFramePermissions": []
+}
